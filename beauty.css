@@ -1,0 +1,12 @@
+h1{
+font-weight: 900;
+}
+p{
+  width: 50%;
+  color: rgb(88, 85, 85);
+}
+button{
+  color: white;
+  background-color: red;
+  border: none;
+}
